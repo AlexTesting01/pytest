@@ -5,7 +5,6 @@ from pydantic.types import PastDate, FutureDate
 from pydantic.networks import IPv6Address, IPv4Address
 from pydantic.color import Color
 
-from exa
 
 class Phisical(BaseModel):
   color: Color
@@ -30,6 +29,6 @@ class Computer(BaseModel):
     expiration_at: FutureDate
     host_v4: IPv4Address
     host_v6: IPv6Address
-    deteiled_info:
+
     
     
